@@ -26,7 +26,8 @@ This repository captures reusable patterns and technical guidance for AI-assiste
 │   ├── workflows/
 │   │   └── ai-assisted-cloud-configuration.md
 │   └── case-studies/
-│       └── custom-domain-and-cloudflare-setup.md
+│       ├── custom-domain-and-cloudflare-setup.md
+│       └── cloudflare-github-pages-production-deployment.md
 └── CONTRIBUTING.md
 ```
 
