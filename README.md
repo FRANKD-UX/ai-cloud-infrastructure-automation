@@ -44,6 +44,7 @@ This repository captures reusable patterns and technical guidance for AI-assiste
 2. Browse the [reference architecture](docs/architecture/reference-architecture.md) to understand the overall approach.
 3. Select your AI provider from the [providers](docs/providers/) directory and your platform from the [platforms](docs/platforms/) directory.
 4. Follow the [AI-assisted cloud configuration workflow](docs/workflows/ai-assisted-cloud-configuration.md) for your first automation.
+5. For a working profile-routing example, see the [Hermes Agent multi-agent setup guide](docs/hermes-multi-agent-setup.md).
 
 ## License
 
